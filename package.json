@@ -1,0 +1,16 @@
+{
+  "name": "bsv-agent-job",
+  "version": "0.1.0",
+  "description": "AI agent that accepts jobs via BSV transactions and returns results on-chain",
+  "main": "agent.cjs",
+  "scripts": {
+    "start": "node agent.cjs",
+    "send": "node send-job.cjs"
+  },
+  "keywords": ["bsv", "ai", "agent", "on-chain", "job"],
+  "author": "axiemaid",
+  "license": "MIT",
+  "dependencies": {
+    "bsv": "^1.5.6"
+  }
+}
